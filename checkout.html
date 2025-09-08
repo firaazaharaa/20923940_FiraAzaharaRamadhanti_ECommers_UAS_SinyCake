@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - Toko Kue Manis</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="hero small">
+    <img src="images/banner.jpg" alt="Checkout" class="hero-image">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Checkout</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Produk</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+        <li>
+          <a href="cart.html" class="cart-link">
+            🛒 <span id="cart-count">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Ringkasan Belanja -->
+  <main>
+    <section class="checkout">
+      <h2>Ringkasan Belanja</h2>
+      <table id="checkout-table">
+        <thead>
+          <tr>
+            <th>Produk</th>
+            <th>Harga</th>
+            <th>Jumlah</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Diisi dari script.js -->
+        </tbody>
+      </table>
+      <h3>Total Bayar: Rp <span id="checkout-total">0</span></h3>
+
+      <!-- Form Pemesan -->
+      <h2>Data Pemesan</h2>
+      <form id="checkout-form">
+        <label for="name">Nama Lengkap</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="phone">Nomor HP</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="address">Alamat Lengkap</label>
+        <textarea id="address" name="address" rows="4" required></textarea>
+
+        <label for="payment">Metode Pembayaran</label>
+        <select id="payment" name="payment" required>
+          <option value="">-- Pilih Metode Pembayaran --</option>
+          <option value="Transfer Bank">🏦 Transfer Bank</option>
+          <option value="COD">🚚 Bayar di Tempat (COD)</option>
+          <option value="E-Wallet">📱 E-Wallet (OVO, GoPay, Dana)</option>
+        </select>
+
+        <button type="submit" class="btn">Konfirmasi Pesanan</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Siny Cake | Alamat: Jl. Mawar No. 10, Jakarta | HP: 0812-3456-7890 | Email: sinycake@gmail.com</p>
+  </footer>
+</body>
+</html>

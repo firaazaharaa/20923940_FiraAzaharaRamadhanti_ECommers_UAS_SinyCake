@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keranjang Belanja</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="hero small">
+    <img src="images/banner.jpg" alt="Keranjang Belanja" class="hero-image">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Keranjang Belanja</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Produk</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+        <li>
+          <a href="cart.html" class="cart-link active">
+            🛒 <span id="cart-count">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Isi Keranjang -->
+  <main>
+    <section class="cart">
+      <h2>Daftar Belanja</h2>
+      <table id="cart-table">
+        <thead>
+          <tr>
+            <th>Produk</th>
+            <th>Harga</th>
+            <th>Jumlah</th>
+            <th>Total</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Isi keranjang akan di-generate oleh script.js -->
+        </tbody>
+      </table>
+      <div class="cart-summary">
+        <h3>Total Belanja: Rp <span id="cart-total">0</span></h3>
+        <button class="btn checkout">Checkout</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Siny Cake | Alamat: Jl. Mawar No. 10, Jakarta | HP: 0812-3456-7890 | Email: sinycake@gmail.com</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak - Siny Cake</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="hero small">
+    <img src="images/banner.jpg" alt="Kontak Siny Cake" class="hero-image">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Hubungi Kami</h1>
+      <p>Kami siap melayani pertanyaan dan pesananmu 🍰</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Produk</a></li>
+        <li><a href="contact.html" class="active">Kontak</a></li>
+        <li>
+          <a href="cart.html" class="cart-link">
+            🛒 <span id="cart-count">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Kontak -->
+  <main>
+    <section class="contact">
+      <div class="contact-info">
+        <h2>Informasi Kontak</h2>
+        <p><strong>Alamat:</strong> Jl. Mawar No. 10, Jakarta</p>
+        <p><strong>Telepon:</strong> 0812-3456-7890</p>
+        <p><strong>Email:</strong> sinycake@gmail.com</p>
+        <p><strong>Jam Buka:</strong> Setiap hari, 09.00 - 21.00</p>
+      </div>
+
+      <div class="contact-form">
+        <h2>Kirim Pesan</h2>
+        <form id="contact-form">
+          <label for="name">Nama Lengkap</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="message">Pesan</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Siny Cake | Alamat: Jl. Mawar No. 10, Jakarta | HP: 0812-3456-7890 | Email: sinycake@gmail.com</p>
+  </footer>
+</body>
+</html>
